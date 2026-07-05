@@ -14,7 +14,9 @@ const pool = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
-  connectTimeout: 5000,
+  connectTimeout: 10000,
+  // SSL required for Aiven cloud MySQL
+  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false,
 });
 
 // Test the connection on startup and log a clear message
