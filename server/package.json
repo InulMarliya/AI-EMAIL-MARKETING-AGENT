@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "echo build complete",
     "dev": "node --use-system-ca app.js",
     "start": "node app.js"
   },
