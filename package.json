@@ -1,0 +1,13 @@
+{
+  "name": "ai-email-marketing-agent",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace client -- --host 127.0.0.1\" \"npm run dev --workspace server\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.5"
+  }
+}
